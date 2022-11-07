@@ -14,7 +14,7 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 ## External Opportunities
 ### Co-marketing
 * Ability to market games partnered with while those games can market that they use our software.
-###Co-development
+### Co-development
 * Developers can request functionality from our software that we can implement.
 * Partners will be provided resources to integrate our software.
 ### Conferences
@@ -22,5 +22,5 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 * [GDC](https://gdconf.com/)
 ## Strategy
 ### Easy Anti-Cheat/Epic Games
- 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fstarcitizen.tools%2FEasy_Anti-Cheat&psig=AOvVaw378TRXl07Z7ubcDPlUk6Hs&ust=1667945954246000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCIjC-YeNnfsCFQAAAAAdAAAAABAD) ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.epicgames.com%2Fsite%2Fen-US%2Fhome&psig=AOvVaw0yNlF3-XfKBhKXvcgkNPBU&ust=1667945985729000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCOCq9ZGNnfsCFQAAAAAdAAAAABAD)
 
