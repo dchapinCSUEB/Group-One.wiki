@@ -22,6 +22,33 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 * [GDC](https://gdconf.com/)
 ## Strategy
 ### Easy Anti-Cheat/Epic Games
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fstarcitizen.tools%2FEasy_Anti-Cheat&psig=AOvVaw378TRXl07Z7ubcDPlUk6Hs&ust=1667945954246000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCIjC-YeNnfsCFQAAAAAdAAAAABAD) 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.epicgames.com%2Fsite%2Fen-US%2Fhome&psig=AOvVaw0yNlF3-XfKBhKXvcgkNPBU&ust=1667945985729000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCOCq9ZGNnfsCFQAAAAAdAAAAABAD)
+Company Overview
+
+Easy Anti-Cheat was originally developed by Kamu, a Finnish firm founded in 2013 that specialized in game security and player services. Their anti-cheat software was first used in a commercial video game in 2016, with 2017 being their breakout year after partnering with Epic Games for the cultural phenomenon, Fortnite. In 2018, Epic Games purchased Kamu and now bundles Easy Anti-Cheat as a part of their Epic Online Services. Easy Anti-Cheat is currently partnered with over 70 game developers and is currently used by a player base greater than 100 million users.
+
+Product
+
+For their software to work it is run both on the dedicated server hosting the online game, as well as locally on the player's computer. The locally installed form of the software runs at the kernel level, allowing it to detect anything accessing the game's data stream. It also checks to see whether or not there has been any tampering to game files themselves.
+
+The software is developed to both prevent exploits as well as to detect them, but emphasizes the former. Their website states their belief that "The traditional mass–penalization approach does not deliver long–term sustainable results". Developers must also allow for player reporting of those in their games that they believe may be cheating. Easy Anti-Cheat uses this information in order to gain context and feedback on their systems effectiveness.
+
+The software's website also touches on their thoughts towards privacy, "we don't accept anti–cheat solutions should by default be privacy invasive." Easy Anti-Cheat is a third-party entity, and restricts the information provided to game developers that their software collects. The exact details of how this privacy is maintained is unknown.
+
+Model
+
+After the purchase of Kamu by Epic Games, Easy Anti-Cheat became bundled with the company's Epic Online Services, which is offered to game developers for free. Epic's stated reasoning for their lack of cost as being due to the enormous scale at which they now operate. They hope that with EOS being free they can influence developers to adopt more of their tools.
+
+Epic Games has documentation aimed at developers in order to properly implement Easy Anti-Cheat. Outside of this documentation, the software's online presence is limited to a website and social media accounts that have been inactive since around the takeover by Epic Games. The broader EOS accounts are mainly catered towards game developers, not the players of the games.
+
+Discussion
+
+Easy Anti-Cheat has found its success through marketing itself to developers as a solution to an all too common issue in the gaming industry. Through successful marketing they were able to build a relationship with an industry leader, which led to the purchasing of the company.
+
+During the development of TREDGR’s anti-cheat software, we must work to have communications with game developers to get feedback as to what they would like to see. These initial communications will not only help guide development, but also serve as an opening down the line when it is time to market. For us to gain the trust of game developers and the overall community, we must gain some initial traction. The landing of deals with developers will allow us to show the efficacy of our systems, and improve our ability to market to others.
+
+A way to differentiate ourselves from Easy Anti-Cheat would be to not just market ourselves to game developers, but also to those whose computers our software will have access to. This will need to be achieved through providing users as much information as possible. This will include what the software has access to, what data is being collected, and to whom has access to that data.
+
+Easy Anti-Cheat does not give out much in the way of information on how their system works, to stay one step ahead of those looking to bypass their systems. We feel as though there is a balance that can be reached that will both provide effectiveness and clarity. Through building a positive reputation with gamers we can work towards our goal as being seen as the gold standard of anti-cheat software.
+
+The procurement of Easy Anti-Cheat by Epic Games has helped proliferate the use of the software, through both its reduction in cost and ease of access. Unfortunately, competing with Epic’s pricing is not something that we can do. Down the line we can look to partner with similar companies, but we cannot lose sight of our ideals. Any offer that we receive must be evaluated before proceeding in order to not risk the reputation we hope to build for ourselves. Besides its affiliation with Epic Games, Easy Anti-Cheat, has remained a third-party service, which we hope to stay. This will help us to limit conflicts that may hurt the trust gamers have in us to provide them with a fair and private experience.
 
