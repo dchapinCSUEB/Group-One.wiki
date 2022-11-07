@@ -24,7 +24,39 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 ## Strategy
 ### Objective & Key Results
 #### Objective One
+Develop initial relationship with game development companies
 
+Key Results
+* Contact 40 game development firms to introduce ourselves
+* Hold meetings with 5 firms for with an aim to discuss what they would like in an anti-cheat
+* Keep in contact with all of these firms to keep them up to date on our way to market
+#### Objective Two
+Increase marketability of the software
+
+Key Results
+* Survey 10,000 gamers to see what they are looking for in an anti-cheat software
+* Assess feedback from gamers and developers and implement at least 2 features
+* Generate a website that contains documentation for both developers and users
+#### Objective Three
+Surpass a user base of 25,000 unique users for the quarter
+
+Key Results
+* Pitch anti-cheat with 50 game development companies
+* Demonstrate software to 10 companies
+* Partner for 3 new games
+#### Objective Four
+Achieve record outreach to users
+
+Key Results
+* Increase website traffic to 1.5x previous quarter
+* Bring overall Twitter followers to 20,000
+* Attend 2 conventions to display our product with partners
+#### Objective Five
+Increase efficacy of software
+
+Key Results
+* Achieve a 75%/25% split of cheaters detected via in-game detection vs. review
+* Reduce rate of player reports by 10%
 ### Easy Anti-Cheat/Epic Games Case Study
 #### Company Overview
 
