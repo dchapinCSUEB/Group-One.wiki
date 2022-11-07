@@ -20,6 +20,7 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 ### Conferences
 * [E3](https://e3expo.com/)
 * [GDC](https://gdconf.com/)
+## Team Biography
 ## Strategy
 ### Objective & Key Results
 #### Objective One
