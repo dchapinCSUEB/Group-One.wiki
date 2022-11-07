@@ -25,11 +25,11 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 #### Objective One
 
 ### Easy Anti-Cheat/Epic Games Case Study
-Company Overview
+#### Company Overview
 
 Easy Anti-Cheat was originally developed by Kamu, a Finnish firm founded in 2013 that specialized in game security and player services. Their anti-cheat software was first used in a commercial video game in 2016, with 2017 being their breakout year after partnering with Epic Games for the cultural phenomenon, Fortnite. In 2018, Epic Games purchased Kamu and now bundles Easy Anti-Cheat as a part of their Epic Online Services. Easy Anti-Cheat is currently partnered with over 70 game developers and is currently used by a player base greater than 100 million users.
 
-Product
+#### Product
 
 For their software to work it is run both on the dedicated server hosting the online game, as well as locally on the player's computer. The locally installed form of the software runs at the kernel level, allowing it to detect anything accessing the game's data stream. It also checks to see whether or not there has been any tampering to game files themselves.
 
@@ -37,13 +37,13 @@ The software is developed to both prevent exploits as well as to detect them, bu
 
 The software's website also touches on their thoughts towards privacy, "we don't accept anti–cheat solutions should by default be privacy invasive." Easy Anti-Cheat is a third-party entity, and restricts the information provided to game developers that their software collects. The exact details of how this privacy is maintained is unknown.
 
-Model
+#### Model
 
 After the purchase of Kamu by Epic Games, Easy Anti-Cheat became bundled with the company's Epic Online Services, which is offered to game developers for free. Epic's stated reasoning for their lack of cost as being due to the enormous scale at which they now operate. They hope that with EOS being free they can influence developers to adopt more of their tools.
 
 Epic Games has documentation aimed at developers in order to properly implement Easy Anti-Cheat. Outside of this documentation, the software's online presence is limited to a website and social media accounts that have been inactive since around the takeover by Epic Games. The broader EOS accounts are mainly catered towards game developers, not the players of the games.
 
-Discussion
+#### Discussion
 
 Easy Anti-Cheat has found its success through marketing itself to developers as a solution to an all too common issue in the gaming industry. Through successful marketing they were able to build a relationship with an industry leader, which led to the purchasing of the company.
 
