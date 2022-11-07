@@ -21,6 +21,10 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 * [E3](https://e3expo.com/)
 * [GDC](https://gdconf.com/)
 ## Team Biography
+### Daniel Chapin
+### Richard Gonzales
+### Adrian Ramos
+### Edysson Termonfils
 ## Strategy
 ### Objective & Key Results
 #### Objective One
