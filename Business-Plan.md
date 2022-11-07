@@ -22,7 +22,7 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 * [GDC](https://gdconf.com/)
 ## Team Biography
 ### Daniel Chapin
-[[[messages_0 (10).jpeg|alt=Dan]]](https://github.com/dchapinCSUEB/Group-One/blob/dcb8dcd03af61dce42dbff9690b34b1a0ae99242/messages_0%20(10).jpeg)
+(https://github.com/dchapinCSUEB/Group-One/blob/dcb8dcd03af61dce42dbff9690b34b1a0ae99242/messages_0%20(10).jpeg)](https://github.com/dchapinCSUEB/Group-One/blob/cd7ad1d9004f201b47c0602f5960dbb9e7c5f382/DanChapin.jpeg)
 Daniel was born and raised in Rochester, NY. While living there he with a few others began a startup focusing on improving the ability for physical therapists to assess their patients. With a more accurate assessment PTs are able to better prescribe exercises for patients to either improve their sports performance, or just their way of life. With this startup Dan serves as the Lead Software Engineer, where he has built an extensive background in the development of algorithms to find anomalies in a patients performance. He is transferring his skills obtained to his work with TREDGR Anti-Cheat, now developing algorithms to detect anomalies with gamers performance. Dan is one TREDGR's founding members, serving as the Lead Software Developer since 2022. While working he is also attending California State East Bay, where he hopes to obtain his Bachelor's in Computer Science in 2024.
 ### Richard Gonzales
 ### Adrian Ramos
