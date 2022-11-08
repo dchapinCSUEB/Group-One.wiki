@@ -24,8 +24,8 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 ![Daniel Chapin](https://github.com/dchapinCSUEB/Group-One/blob/main/DanChapin_C.jpg?raw=true)
 
 Daniel was born and raised in Rochester, NY. While living there he with a few others began a startup focusing on improving the ability for physical therapists to assess their patients. With a more accurate assessment PTs are able to better prescribe exercises for patients to either improve their sports performance, or just their way of life. With this startup Dan serves as the Lead Software Engineer, where he has built an extensive background in the development of algorithms to find anomalies in a patients performance. He is transferring his skills obtained to his work with TREDGR Anti-Cheat, now developing algorithms to detect anomalies with gamers performance. Dan is one TREDGR's founding members, serving as the Lead Software Developer since 2022. While working he is also attending California State East Bay, where he hopes to obtain his Bachelor's in Computer Science in 2024.
-### Richard Gonzales
-### Adrian Ramos
+## Richard Gonzales
+## Adrian Ramos
 Adrian Ramos is born and raised in the San Francisco Bay Area. He is a member of the ITS Web Services team improving web accessibility across the CSU EB website and provides IT Support for faculty, students, and anyone using the CSUEB site. Adrian serves in the role of QA Engineer and IT Support at TREDGR. He provides the company with a high expectation of QA Integrity to meet all expectations such as compliance for accessibility. TREDGR strives to uphold all compliance so all users feel welcome to use any TREDGR-developed software. Adrian assures all company platforms and systems are up to standards for company usage. Currently, Adrian is an Undergraduate Computer Science student at the institution California State University - East Bay where he plans to graduate in the year 2023.
 ## Edysson Termonfils
 ![Edysson Termonfils](https://github.com/dchapinCSUEB/Group-One/blob/main/Edysson_C.jpg?raw=true)
