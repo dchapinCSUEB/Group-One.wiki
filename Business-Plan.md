@@ -100,3 +100,5 @@ Easy Anti-Cheat does not give out much in the way of information on how their sy
 
 The procurement of Easy Anti-Cheat by Epic Games has helped proliferate the use of the software, through both its reduction in cost and ease of access. Unfortunately, competing with Epic’s pricing is not something that we can do. Down the line we can look to partner with similar companies, but we cannot lose sight of our ideals. Any offer that we receive must be evaluated before proceeding in order to not risk the reputation we hope to build for ourselves. Besides its affiliation with Epic Games, Easy Anti-Cheat, has remained a third-party service, which we hope to stay. This will help us to limit conflicts that may hurt the trust gamers have in us to provide them with a fair and private experience.
 
+## Slogan
+Ensuring competitive integrity while respecting privacy
