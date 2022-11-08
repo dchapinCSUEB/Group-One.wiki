@@ -69,6 +69,7 @@ Key Results
 * Achieve a 75%/25% split of cheaters detected via in-game detection vs. review
 * Reduce rate of player reports by 10%
 ### Easy Anti-Cheat/Epic Games Case Study
+![](https://github.com/dchapinCSUEB/Group-One/blob/main/easy-anti-cheat-top.png?raw=true)
 #### Company Overview
 
 Easy Anti-Cheat was originally developed by Kamu, a Finnish firm founded in 2013 that specialized in game security and player services. Their anti-cheat software was first used in a commercial video game in 2016, with 2017 being their breakout year after partnering with Epic Games for the cultural phenomenon, Fortnite. In 2018, Epic Games purchased Kamu and now bundles Easy Anti-Cheat as a part of their Epic Online Services. Easy Anti-Cheat is currently partnered with over 70 game developers and is currently used by a player base greater than 100 million users.
