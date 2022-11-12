@@ -1,8 +1,7 @@
 # Core Items
 * **Uphold the security and privacy of our end-users data**    
 
-As an anti-cheat software company, we are entrusted to monitor software, systems, or servers in hopes of detecting and preventing any cheating. This comes with the enormous responsibility of TREDGR to maintain the security and privacy of the end user. Any point of access we utilize for monitoring will be treated with the highest level of care. Any information collected by our software to do this detection will be solely used for the purpose of detection and will not be collected and stored on any scale. We maintain the stance that an anti-cheat solution does not require inherent privacy invasion.
-***
+> As an anti-cheat software company, we are entrusted to monitor software, systems, or servers in hopes of detecting and preventing any cheating. This comes with the enormous responsibility of TREDGR to maintain the security and privacy of the end user. Any point of access we utilize for monitoring will be treated with the highest level of care. Any information collected by our software to do this detection will be solely used for the purpose of detection and will not be collected and stored on any scale. We maintain the stance that an anti-cheat solution does not require inherent privacy invasion.
 
 * **Uphold complete transparency of requirements for our software**   
 
