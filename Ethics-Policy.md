@@ -2,6 +2,7 @@
 
 # Board
 ## Elon Musk
+![](https://github.com/dchapinCSUEB/Group-One/blob/main/Elon_Musk.png?raw=true)
 Elon Musk is a South African born June 28, 1971. His first major achievement was his co-founding of PayPal, an electronic financial organization. He is the CEO of multiple companies, including TESLA, an electric car manufacturer, SpaceX, a private space company focused on spacecrafts, launches and satellite communications and most recently Twitter, the social media platform. 
  
 Elon would be a valued member of our board due to his extensive knowledge in leading companies and connections he has built through his vast experience. His leadership has made many companies succeed so there is no reason that he wouldn’t help TREDGR Anti-Cheat.
