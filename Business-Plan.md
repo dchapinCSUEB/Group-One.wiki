@@ -21,8 +21,7 @@ There is a need for an anti-cheat that game developers and gamers trust. A prope
 * [GDC](https://gdconf.com/)
 # Team Biography
 ## Daniel Chapin
-![Daniel Chapin](https://github.com/dchapinCSUEB/Group-One/blob/main/DanChapin_C.jpg?raw=true)
-
+![Daniel Chapin](https://github.com/dchapinCSUEB/Group-One/blob/main/DanChapin_C.jpg?raw=true)  
 Daniel was born and raised in Rochester, NY. While living there he with a few others began a startup focusing on improving the ability for physical therapists to assess their patients. With a more accurate assessment PTs are able to better prescribe exercises for patients to either improve their sports performance, or just their way of life. With this startup Dan serves as the Lead Software Engineer, where he has built an extensive background in the development of algorithms to find anomalies in a patients performance. He is transferring his skills obtained to his work with TREDGR Anti-Cheat, now developing algorithms to detect anomalies with gamers performance. Dan is one TREDGR's founding members, serving as the Lead Software Developer since 2022. While working he is also attending California State East Bay, where he hopes to obtain his Bachelor's in Computer Science in 2024.
 ## Richard Gonzales
 Richard Gonzales was born and raised in San Jose around the bay area. Being located near Silicon Valley had a great influence on where he set his sights for success. Constantly being surrounded by individuals proficient in technology and using it to enjoy leisure activities created a desire to become a programmer. Richard holds the position of security and data specialist where he is responsible for updating and maintaining the highest level of security in TREDGR’s anti-cheat software while constantly scanning for new, unknown threats. He is currently attending California State University East Bay and is expected to graduate in 2023 with a Computer Science Bachelor’s degree.
