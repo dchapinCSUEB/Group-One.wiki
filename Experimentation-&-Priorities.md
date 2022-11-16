@@ -8,13 +8,19 @@ Our results show for the Asia region: During the first 2 hours of the server bei
 For the European region: After 5 hours of being online, 9 users were flagged for having an external program running at the same time as Battlefield 4. 
 
 For both regions our software ran a background check on each user. Prior to the user gaining access to the server TREDGR required each user to accept the terms of service by allowing TREDGR Anti-Cheat to gain access to their operating system files such as "task manager".
+
 At the end of the test run, we specifically asked the server owners to take a quick survey regarding their experience with our test run.
 
 1. On a scale of 1-10 did TREDGR Anti-Cheat live up to their expectation of compatibility?   
+
 The average response was 9 out of 10.
+
 2. Would they be willing to implement TREDGR Anti-cheat in their servers including other games?   
+
 Most answers came out positive.
+
 3. Would they recommend TREDGR to other server owners or game developers?   
+
 All said that they would recommend our software.
 
 # Priorities
