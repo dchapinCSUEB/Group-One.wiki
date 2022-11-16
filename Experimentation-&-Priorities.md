@@ -13,15 +13,15 @@ At the end of the test run, we specifically asked the server owners to take a qu
 
 1. On a scale of 1-10 did TREDGR Anti-Cheat live up to their expectation of compatibility?   
 
-The average response was 9 out of 10.
+     The average response was 9 out of 10.
 
 2. Would they be willing to implement TREDGR Anti-cheat in their servers including other games?   
 
-Most answers came out positive.
+     Most answers came out positive.
 
 3. Would they recommend TREDGR to other server owners or game developers?   
 
-All said that they would recommend our software.
+     All said that they would recommend our software.
 
 # Priorities
 The experiment that we would prioritize is in the linking of user accounts and their IP address. Each user could reset their IP address, but that would not allow them to join the game’s online servers, since it does not support software hiding IP addresses. Take for example, Battlefield 4 multiplayer servers use the same strategies in order to stop players from accessing servers that they should not. High reports of hackers led for this to be implemented in their anti-cheat to recognize a previously caught cheater. 
